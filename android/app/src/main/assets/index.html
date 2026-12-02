@@ -16,6 +16,15 @@
 /* Library text is non-selectable; form controls remain editable. */
 body, body *:not(input):not(textarea):not(select):not(option):not([contenteditable="true"]) {-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 input,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+/* Keep the updated library selection behavior out of the in-game player.
+   The player retains the prior browser interaction defaults. */
+.player-overlay, .player-overlay *:not(input):not(textarea):not(select):not(option):not([contenteditable="true"]) {
+  -webkit-user-select: auto;
+  user-select: auto;
+  -webkit-touch-callout: default;
+  -webkit-tap-highlight-color: initial;
+}
+
 .state-library{margin-top:26px;padding:20px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#151b2a,#101521)}.state-library-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.state-library-head h3{margin:0;font-size:17px}.state-folder-tools{display:flex;gap:8px;flex-wrap:wrap}.state-folder-tools button{border:1px solid #45405f;background:#211d35;color:#e8ddff;border-radius:7px;padding:8px 11px;font-size:10px}.state-folder-status{font:10px 'DM Mono';color:var(--muted);margin:10px 0 14px}.state-game-group{border-top:1px solid var(--line);padding-top:15px;margin-top:14px}.state-game-title{font-size:12px;font-weight:700;margin-bottom:10px}.state-card{display:flex;align-items:center;gap:12px;padding:10px;margin:8px 0;background:#0d111c;border:1px solid var(--line);border-radius:9px;min-width:0}.state-thumb{width:86px;height:58px;flex:none;object-fit:cover;background:#05070c;border-radius:5px}.state-thumb-placeholder{display:grid;place-items:center;color:#a78bfa;font-size:22px}.state-info{min-width:0;flex:1}.state-name{font-size:11px;font-weight:700;overflow-wrap:anywhere}.state-meta{font:9px 'DM Mono';color:#8790a5;margin-top:5px}.state-actions{display:flex;gap:7px;align-items:center}.state-play{background:#a78bfa;color:#160f27;border:0;border-radius:6px;padding:8px 12px;font-size:10px;font-weight:700}.state-delete{width:34px;height:32px;border:1px solid #8d4658;background:#351b28;color:#ff879d;border-radius:6px;font-size:17px}.state-empty{color:var(--muted);font-size:11px;padding:14px 0}.library-primary-tools{display:flex;gap:8px;align-items:center}.library-load-button{border:1px solid #66529c;background:#211d35;color:#e8ddff;padding:9px 13px;border-radius:7px;font-size:11px}
 
 
